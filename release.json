@@ -1,8 +1,8 @@
 {
-  "source_commit": "2b18ac694403e887bb6bd4e69266c663c1bec263",
+  "source_commit": "570ec1829e8dbac3858b21eba3b5669cc14ab771",
   "version": "0.1.0",
   "build_number": "1",
   "mode": "JODB Live",
   "gateway": "https://jordan-erp-jodb-gateway.abdallahalhyari.workers.dev",
-  "main_js_sha256": "6ceab835fbf098dbdcb9ee407c616cdbec60f025211f1c159b1ece04d4374ae7"
+  "main_js_sha256": "8d4d4ed4b7889a6f60c8f4baca182f8431e412c4ebfe5226cbc4e01ee3698306"
 }
